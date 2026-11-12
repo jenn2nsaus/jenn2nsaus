@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @jenn2nsaus
-- 👀 I’m interested in web development, print projects
+- 👀 I’m interested in web development, print projects, and automation
 - 🌱 I’m currently learning about Github
 - 💞️ I’m looking to collaborate on maps for local family activities in the Peninsula Area
 - 📫 How to reach me jenn2nsaus@gmail.com
