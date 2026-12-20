@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on maps for local family activities in the Peninsula Area
 - 📫 How to reach me jenn2nsaus@gmail.com
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: I am an American living in Australia 
+- ⚡ Fun fact: I am dual citizen of the US and Australia.
 
 <!---
 jenn2nsaus/jenn2nsaus is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
